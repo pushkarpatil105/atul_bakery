@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
@@ -40,10 +41,14 @@ export function Header() {
         <div className="flex items-center justify-between h-[72px]">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-11 h-11 rounded-full bg-primary flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
-              <span className="text-white font-heading text-lg font-bold leading-none">
-                A
-              </span>
+            <div className="relative w-11 h-11 rounded-full overflow-hidden border-2 border-accent/25 bg-[#2B1B15] flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
+              <Image
+                src="/logo.png"
+                alt="Atul Bakery Logo"
+                fill
+                className="object-cover scale-110"
+                sizes="44px"
+              />
             </div>
             <div className="flex flex-col">
               <span className="font-heading text-xl font-bold text-primary leading-tight">

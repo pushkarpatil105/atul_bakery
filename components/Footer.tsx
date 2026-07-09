@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { siteConfig } from "@/site.config";
@@ -45,10 +46,14 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-5">
-              <div className="w-11 h-11 rounded-full bg-accent flex items-center justify-center">
-                <span className="text-white font-heading text-lg font-bold">
-                  A
-                </span>
+              <div className="relative w-11 h-11 rounded-full overflow-hidden border border-accent/25 bg-[#2B1B15] flex items-center justify-center">
+                <Image
+                  src="/logo.png"
+                  alt="Atul Bakery Logo"
+                  fill
+                  className="object-cover scale-110"
+                  sizes="44px"
+                />
               </div>
               <div>
                 <h3 className="font-heading text-xl font-bold text-white leading-tight">
