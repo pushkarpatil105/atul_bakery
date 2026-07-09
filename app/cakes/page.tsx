@@ -182,7 +182,7 @@ function CatalogContent() {
             {/* Mobile filter toggle is inside FilterSidebar */}
 
             {filteredProducts.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+              <div className="grid grid-cols-2 xl:grid-cols-3 gap-3 sm:gap-6">
                 {filteredProducts.map((product, i) => (
                   <ProductCard key={product.id} product={product} index={i} />
                 ))}
