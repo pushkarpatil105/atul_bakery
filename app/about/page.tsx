@@ -47,7 +47,7 @@ const team = [
     name: "Atul Patel",
     role: "Founder & Head Baker",
     image:
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&h=400&fit=crop",
     desc: "With 15+ years of baking experience, Atul brings traditional recipes to life with a modern twist.",
   },
   {
@@ -61,7 +61,7 @@ const team = [
     name: "Rajesh Kumar",
     role: "Master Baker",
     image:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=400&fit=crop",
     desc: "Our bread and pastry expert. Rajesh's sourdough has its own fan following in the city.",
   },
 ];
