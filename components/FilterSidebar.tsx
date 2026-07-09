@@ -292,7 +292,7 @@ export function FilterSidebar({
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="fixed inset-0 bg-black/40 z-50 lg:hidden"
+              className="fixed inset-0 bg-black/40 z-[60] lg:hidden"
               onClick={() => setMobileOpen(false)}
             />
             <motion.div
@@ -300,7 +300,7 @@ export function FilterSidebar({
               animate={{ x: 0 }}
               exit={{ x: "-100%" }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
-              className="fixed left-0 top-0 bottom-0 w-[320px] max-w-[85vw] bg-background z-50 overflow-y-auto p-6 lg:hidden"
+              className="fixed left-0 top-0 bottom-0 w-[320px] max-w-[85vw] bg-background z-[60] overflow-y-auto p-6 lg:hidden"
             >
               <button
                 onClick={() => setMobileOpen(false)}

@@ -15,6 +15,21 @@ export function CategoryChip({
   active = false,
   onClick,
 }: CategoryChipProps) {
+  let pastelStyle = "bg-white border-primary/10 text-primary hover:border-accent/40";
+  if (label.includes("Wedding Cake")) {
+    pastelStyle = "bg-[#FDF2F8] border-[#FBCFE8]/40 text-[#BE185D] hover:border-[#BE185D]/40";
+  } else if (label.includes("Birthday Cake")) {
+    pastelStyle = "bg-[#FFF7ED] border-[#FED7AA]/40 text-[#C2410C] hover:border-[#C2410C]/40";
+  } else if (label.includes("Anniversary Cake")) {
+    pastelStyle = "bg-[#FFF1F2] border-[#FECDD3]/40 text-[#BE123C] hover:border-[#BE123C]/40";
+  } else if (label.includes("Photo Cake")) {
+    pastelStyle = "bg-[#FEFCE8] border-[#FEF08A]/40 text-[#854D0E] hover:border-[#854D0E]/40";
+  } else if (label.includes("Cookies")) {
+    pastelStyle = "bg-[#F0FDF4] border-[#BBF7D0]/40 text-[#15803D] hover:border-[#15803D]/40";
+  } else if (label.includes("Bread & Pastries")) {
+    pastelStyle = "bg-[#F0F9FF] border-[#BAE6FD]/40 text-[#0369A1] hover:border-[#0369A1]/40";
+  }
+
   return (
     <motion.button
       whileHover={{ scale: 1.05 }}
@@ -24,7 +39,7 @@ export function CategoryChip({
       className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium font-body transition-all duration-300 whitespace-nowrap cursor-pointer border-2 ${
         active
           ? "bg-accent text-white border-accent shadow-lg shadow-accent/25"
-          : "bg-white text-primary border-primary/10 hover:border-accent/40 hover:text-accent shadow-sm"
+          : `${pastelStyle} shadow-sm`
       }`}
     >
       <span>{label}</span>

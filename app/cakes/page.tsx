@@ -127,7 +127,7 @@ function CatalogContent() {
       </section>
 
       {/* Search + Sort Bar */}
-      <div className="bg-white border-b border-primary/5 sticky top-[72px] z-30">
+      <div className="bg-white border-b border-primary/5 relative md:sticky md:top-[72px] z-30">
         <div className="container-bakery py-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
           {/* Search */}
           <div className="relative flex-1 max-w-md">
